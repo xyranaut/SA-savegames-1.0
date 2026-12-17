@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "saves": [
+    {
+      "id": "big-smoke",
+      "name": "Big Smoke",
+      "about": "Saved after the mission “Big Smoke”. No cheats used.",
+      "completion": 0.53,
+      "date": "2026-12-17",
+      "file": "saves/big-smoke.b",
+      "save_version": "35DA8175",
+      "size": 202752,
+      "sha256": "8af1107e947b4ed25bad6fd39023ab84a4a715d9e267ffc944ced5d04502a925"
+    },
+    {
+      "id": "learning-to-fly",
+      "name": "Learning to Fly",
+      "about": "Saved after the mission “Learning to Fly”. No cheats used.",
+      "completion": 34.22,
+      "date": "2026-12-17",
+      "file": "saves/learning-to-fly.b",
+      "save_version": "35DA8175",
+      "size": 202752,
+      "sha256": "39d715c0dd25da61232fed5061c296e580558264494f5930bc1a2bb614a63f09"
+    },
+    {
+      "id": "puncture-wounds",
+      "name": "Puncture Wounds",
+      "about": "Saved after the mission “Puncture Wounds”. No cheats used.",
+      "completion": 39.57,
+      "date": "2026-12-17",
+      "file": "saves/puncture-wounds.b",
+      "save_version": "35DA8175",
+      "size": 202752,
+      "sha256": "c0ac65daaec4e8cfe6f9e255592f3e774ec308a2b5b92c2322cf482f57977b20"
+    },
+    {
+      "id": "king-of-san-andreas",
+      "name": "King of San Andreas",
+      "about": "Saved after the mission “King of San Andreas”. No cheats used.",
+      "completion": 100.0,
+      "date": "2026-12-17",
+      "file": "saves/king-of-san-andreas.b",
+      "save_version": "35DA8175",
+      "size": 202752,
+      "sha256": "500712e27976ce4b874cdeef095dfdbd429e19b978284614d92b8c0bd909623b"
+    }
+  ]
+}
